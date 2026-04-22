@@ -25,3 +25,8 @@ Data Center Dataset
 Source: DataCenterMap
 https://www.datacentermap.com/usa/
 Note: Data was manually compiled at the state level using publicly available counts.
+
+Live Demo
+https://csce567-final-project.onrender.com
+
+This allows users to explore the interactive dashboard without installing or running the project locally.
