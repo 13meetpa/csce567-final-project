@@ -27,6 +27,7 @@ state_abbrev = {
 summary_df["abbr"] = summary_df["State"].map(state_abbrev)
 
 app = Dash(__name__)
+server = app.server
 app.title = "Data Centers and Electricity Prices"
 
 years = sorted(yearly_df["Year"].unique())
