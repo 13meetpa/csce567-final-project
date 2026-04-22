@@ -1,0 +1,307 @@
+State,Year,ResidentialPrice
+Alabama,2019,12.53
+Alabama,2020,12.58
+Alabama,2021,12.96
+Alabama,2022,14.25
+Alabama,2023,14.63
+Alabama,2024,15.18
+Alaska,2019,22.92
+Alaska,2020,22.57
+Alaska,2021,22.55
+Alaska,2022,23.1
+Alaska,2023,23.9
+Alaska,2024,24.82
+Arizona,2019,12.43
+Arizona,2020,12.27
+Arizona,2021,12.54
+Arizona,2022,13.02
+Arizona,2023,14.02
+Arizona,2024,14.91
+Arkansas,2019,9.8
+Arkansas,2020,10.41
+Arkansas,2021,11.27
+Arkansas,2022,12.05
+Arkansas,2023,12.25
+Arkansas,2024,12.32
+California,2019,19.15
+California,2020,20.45
+California,2021,22.82
+California,2022,25.84
+California,2023,29.51
+California,2024,31.97
+Colorado,2019,12.18
+Colorado,2020,12.36
+Colorado,2021,13.07
+Colorado,2022,14.19
+Colorado,2023,14.3
+Colorado,2024,14.92
+Connecticut,2019,21.87
+Connecticut,2020,22.71
+Connecticut,2021,21.91
+Connecticut,2022,24.61
+Connecticut,2023,29.88
+Connecticut,2024,28.75
+Delaware,2019,12.55
+Delaware,2020,12.56
+Delaware,2021,12.52
+Delaware,2022,13.71
+Delaware,2023,15.73
+Delaware,2024,16.57
+District Of Columbia,2019,12.98
+District Of Columbia,2020,12.63
+District Of Columbia,2021,13.09
+District Of Columbia,2022,14.18
+District Of Columbia,2023,16.45
+District Of Columbia,2024,17.71
+Florida,2019,11.7
+Florida,2020,11.27
+Florida,2021,11.9
+Florida,2022,13.9
+Florida,2023,15.21
+Florida,2024,14.14
+Georgia,2019,11.76
+Georgia,2020,12.02
+Georgia,2021,12.51
+Georgia,2022,13.8
+Georgia,2023,13.69
+Georgia,2024,14.08
+Hawaii,2019,32.06
+Hawaii,2020,30.28
+Hawaii,2021,33.49
+Hawaii,2022,43.03
+Hawaii,2023,42.39
+Hawaii,2024,42.86
+Idaho,2019,9.89
+Idaho,2020,9.95
+Idaho,2021,10.16
+Idaho,2022,10.37
+Idaho,2023,11.05
+Idaho,2024,11.52
+Illinois,2019,13.03
+Illinois,2020,13.04
+Illinois,2021,13.18
+Illinois,2022,15.65
+Illinois,2023,15.71
+Illinois,2024,15.87
+Indiana,2019,12.58
+Indiana,2020,12.83
+Indiana,2021,13.37
+Indiana,2022,14.59
+Indiana,2023,14.94
+Indiana,2024,14.77
+Iowa,2019,12.46
+Iowa,2020,12.46
+Iowa,2021,12.73
+Iowa,2022,13.15
+Iowa,2023,13.31
+Iowa,2024,13.4
+Kansas,2019,12.71
+Kansas,2020,12.85
+Kansas,2021,12.98
+Kansas,2022,13.99
+Kansas,2023,13.38
+Kansas,2024,14.15
+Kentucky,2019,10.8
+Kentucky,2020,10.87
+Kentucky,2021,11.5
+Kentucky,2022,12.91
+Kentucky,2023,12.65
+Kentucky,2024,12.79
+Louisiana,2019,9.8
+Louisiana,2020,9.67
+Louisiana,2021,11.02
+Louisiana,2022,12.93
+Louisiana,2023,11.55
+Louisiana,2024,11.73
+Maine,2019,17.89
+Maine,2020,16.81
+Maine,2021,17.02
+Maine,2022,22.44
+Maine,2023,27.42
+Maine,2024,24.29
+Maryland,2019,13.12
+Maryland,2020,13.01
+Maryland,2021,13.12
+Maryland,2022,14.46
+Maryland,2023,16.6
+Maryland,2024,17.86
+Massachusetts,2019,21.92
+Massachusetts,2020,21.97
+Massachusetts,2021,22.89
+Massachusetts,2022,25.97
+Massachusetts,2023,29.61
+Massachusetts,2024,29.35
+Michigan,2019,15.74
+Michigan,2020,16.26
+Michigan,2021,17.54
+Michigan,2022,17.86
+Michigan,2023,18.84
+Michigan,2024,19.3
+Minnesota,2019,13.04
+Minnesota,2020,13.17
+Minnesota,2021,13.5
+Minnesota,2022,14.25
+Minnesota,2023,14.73
+Minnesota,2024,15.45
+Mississippi,2019,11.27
+Mississippi,2020,11.17
+Mississippi,2021,11.56
+Mississippi,2022,12.41
+Mississippi,2023,13.23
+Mississippi,2024,13.39
+Missouri,2019,11.14
+Missouri,2020,11.22
+Missouri,2021,11.42
+Missouri,2022,11.74
+Missouri,2023,12.58
+Missouri,2024,12.91
+Montana,2019,11.13
+Montana,2020,11.24
+Montana,2021,11.22
+Montana,2022,11.33
+Montana,2023,12.54
+Montana,2024,12.66
+Nebraska,2019,10.77
+Nebraska,2020,10.8
+Nebraska,2021,10.75
+Nebraska,2022,10.79
+Nebraska,2023,11.2
+Nebraska,2024,11.53
+Nevada,2019,12.0
+Nevada,2020,11.34
+Nevada,2021,11.49
+Nevada,2022,13.78
+Nevada,2023,16.67
+Nevada,2024,15.0
+New Hampshire,2019,20.05
+New Hampshire,2020,19.04
+New Hampshire,2021,19.85
+New Hampshire,2022,25.46
+New Hampshire,2023,28.15
+New Hampshire,2024,23.4
+New Jersey,2019,15.85
+New Jersey,2020,16.03
+New Jersey,2021,16.35
+New Jersey,2022,16.74
+New Jersey,2023,17.7
+New Jersey,2024,19.34
+New Mexico,2019,12.51
+New Mexico,2020,12.94
+New Mexico,2021,13.52
+New Mexico,2022,13.84
+New Mexico,2023,13.85
+New Mexico,2024,14.2
+New York,2019,17.94
+New York,2020,18.36
+New York,2021,19.48
+New York,2022,22.08
+New York,2023,22.25
+New York,2024,24.43
+North Carolina,2019,11.42
+North Carolina,2020,11.38
+North Carolina,2021,11.32
+North Carolina,2022,11.62
+North Carolina,2023,12.93
+North Carolina,2024,14.13
+North Dakota,2019,10.3
+North Dakota,2020,10.44
+North Dakota,2021,10.85
+North Dakota,2022,10.92
+North Dakota,2023,11.01
+North Dakota,2024,11.51
+Ohio,2019,12.38
+Ohio,2020,12.29
+Ohio,2021,12.77
+Ohio,2022,13.85
+Ohio,2023,15.38
+Ohio,2024,15.99
+Oklahoma,2019,10.21
+Oklahoma,2020,10.12
+Oklahoma,2021,11.0
+Oklahoma,2022,12.44
+Oklahoma,2023,12.08
+Oklahoma,2024,12.24
+Oregon,2019,11.01
+Oregon,2020,11.17
+Oregon,2021,11.37
+Oregon,2022,11.42
+Oregon,2023,12.73
+Oregon,2024,14.7
+Pennsylvania,2019,13.8
+Pennsylvania,2020,13.58
+Pennsylvania,2021,13.76
+Pennsylvania,2022,15.94
+Pennsylvania,2023,18.1
+Pennsylvania,2024,17.77
+Rhode Island,2019,21.73
+Rhode Island,2020,22.01
+Rhode Island,2021,22.3
+Rhode Island,2022,23.21
+Rhode Island,2023,27.02
+Rhode Island,2024,28.65
+South Carolina,2019,12.99
+South Carolina,2020,12.78
+South Carolina,2021,12.86
+South Carolina,2022,13.59
+South Carolina,2023,13.68
+South Carolina,2024,14.23
+South Dakota,2019,11.55
+South Dakota,2020,11.75
+South Dakota,2021,12.22
+South Dakota,2022,12.09
+South Dakota,2023,12.32
+South Dakota,2024,12.86
+Tennessee,2019,10.87
+Tennessee,2020,10.76
+Tennessee,2021,11.07
+Tennessee,2022,12.25
+Tennessee,2023,12.19
+Tennessee,2024,12.42
+Texas,2019,11.76
+Texas,2020,11.71
+Texas,2021,12.11
+Texas,2022,13.76
+Texas,2023,14.46
+Texas,2024,14.94
+Utah,2019,10.4
+Utah,2020,10.44
+Utah,2021,10.43
+Utah,2022,10.84
+Utah,2023,11.2
+Utah,2024,12.22
+Vermont,2019,17.71
+Vermont,2020,19.54
+Vermont,2021,19.26
+Vermont,2022,19.93
+Vermont,2023,20.82
+Vermont,2024,21.9
+Virginia,2019,12.07
+Virginia,2020,12.03
+Virginia,2021,11.96
+Virginia,2022,13.34
+Virginia,2023,14.26
+Virginia,2024,14.41
+Washington,2019,9.71
+Washington,2020,9.87
+Washington,2021,10.11
+Washington,2022,10.26
+Washington,2023,10.98
+Washington,2024,11.9
+West Virginia,2019,11.25
+West Virginia,2020,11.8
+West Virginia,2021,12.15
+West Virginia,2022,13.23
+West Virginia,2023,14.05
+West Virginia,2024,15.07
+Wisconsin,2019,14.18
+Wisconsin,2020,14.32
+Wisconsin,2021,14.52
+Wisconsin,2022,15.62
+Wisconsin,2023,16.88
+Wisconsin,2024,17.18
+Wyoming,2019,11.18
+Wyoming,2020,11.11
+Wyoming,2021,11.17
+Wyoming,2022,11.09
+Wyoming,2023,11.46
+Wyoming,2024,12.47
